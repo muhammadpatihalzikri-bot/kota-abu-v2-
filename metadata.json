@@ -1,0 +1,6 @@
+{
+  "name": "Kota Abu — Bumi Asli",
+  "description": "Jelajahi kota 3D realistis di Bumi ukuran asli dari Denpasar hingga Tokyo, Paris, dan New York lengkap dengan pantai, lalu lintas, siklus waktu, dan mode globe klasik.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
